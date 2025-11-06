@@ -1,0 +1,32 @@
+.annotation-container {
+  padding: 30px;
+}
+
+.annotation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.annotation-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: #6d4aff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.annotation-card {
+  background: white;
+  padding: 40px;
+  margin-top: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.annotation-img {
+  width: 240px;
+  margin-top: 20px;
+}

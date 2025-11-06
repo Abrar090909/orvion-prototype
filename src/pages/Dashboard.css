@@ -1,0 +1,71 @@
+.dashboard-container {
+  padding: 30px;
+  width: 100%;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.large-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.guide-title {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.guide-list {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.guide-list li {
+  margin: 10px 0;
+  font-size: 17px;
+  color: #5a5a5a;
+  cursor: pointer;
+}
+
+.dashboard-illustration img {
+  width: 200px;
+  margin-top: 20px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.team-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.team-stats div {
+  text-align: center;
+}
+
+.team-stats h2 {
+  font-size: 30px;
+}

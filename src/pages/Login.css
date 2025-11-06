@@ -1,0 +1,121 @@
+/* Page background */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom, #e8edfd, #e6f0ff 20%, white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Card wrapper */
+.login-card {
+  width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo */
+.scale-logo {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #000;
+}
+
+/* Title */
+.login-title {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+/* Google button */
+.google-btn, .github-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 28px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.google-btn img,
+.github-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Google button styling */
+.google-btn {
+  background: #4285f4;
+  color: white;
+}
+
+/* Github button styling */
+.github-btn {
+  background: #24292f;
+  color: white;
+}
+
+/* Divider */
+.divider {
+  margin: 12px 0;
+  opacity: 0.6;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #d6d6d6;
+  background: #f7f8fc;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* Forgot password */
+.forgot {
+  font-size: 14px;
+  color: #4a65ff;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+/* Main login button */
+.main-login-btn {
+  width: 100%;
+  padding: 14px;
+  background: #000;
+  color: white;
+  font-size: 15px;
+  border-radius: 30px;
+  cursor: pointer;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.main-login-btn:hover {
+  background: #111;
+}
+
+/* Signup link */
+.no-account {
+  font-size: 14px;
+  color: #333;
+  margin-top: 10px;
+}
+
+.no-account span {
+  color: #4a65ff;
+  cursor: pointer;
+}
